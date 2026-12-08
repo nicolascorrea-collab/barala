@@ -1,16 +1,16 @@
 {
   "id": "./",
-  "name": "BARALÁ! — O jogo virou.",
+  "name": "BARALÁ! O jogo virou.",
   "short_name": "BARALÁ!",
-  "description": "Jogos de cartas originais do BARALÁ!. Prévia jogável. Proibido para menores de 18 anos.",
+  "description": "Jogos de cartas originais do BARALÁ!. Proibido para menores de 18 anos.",
   "lang": "pt-BR",
   "dir": "ltr",
   "start_url": "./#app",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#f8f3e4",
-  "theme_color": "#f8f3e4",
+  "background_color": "#2547e8",
+  "theme_color": "#2547e8",
   "categories": [
     "games",
     "entertainment"
