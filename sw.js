@@ -5,7 +5,7 @@
  * - Imagens (assets/, splash/): usa a cópia guardada na hora e atualiza por trás.
  * - API, version.json e tudo de outro endereço: sempre direto na rede (nada de saldo velho).
  */
-const VERSION = "mxfhrahc";
+const VERSION = "mxfhw3zr";
 const PAGES = `barala-pages-${VERSION}`;
 const IMAGES = "barala-images-v1";
 
