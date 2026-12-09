@@ -1,0 +1,25 @@
+# https://developers.cloudflare.com/workers/static-assets/headers
+# https://opennext.js.org/cloudflare/caching#static-assets-caching
+/_next/static/*
+  Cache-Control: public,max-age=31536000,immutable
+
+# Código, CSS e fontes da prévia (nome com hash: um arquivo nunca muda de conteúdo).
+/bundle/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# Imagens do app (prévia): guardadas no aparelho por um dia e reaproveitadas por uma semana
+# enquanto o navegador confere se mudaram, para a abertura não baixar tudo de novo.
+/assets/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+/splash/*
+  Cache-Control: public, max-age=86400, stale-while-revalidate=604800
+
+# O service worker e a versão publicada sempre atualizados (nada de cópia velha).
+/sw.js
+  Cache-Control: no-cache
+/version.json
+  Cache-Control: no-store
+/index.html
+  Cache-Control: no-cache
+/
+  Cache-Control: no-cache
