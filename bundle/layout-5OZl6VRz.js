@@ -1,0 +1,1 @@
+import{n as e,t}from"./SiteHeader-CYAyeEOR.js";import{Ot as n}from"./index-BmJTohxZ.js";var r=n();function i({children:n}){return(0,r.jsxs)(r.Fragment,{children:[(0,r.jsx)(t,{}),(0,r.jsx)(`main`,{id:`conteudo`,tabIndex:-1,children:n}),(0,r.jsx)(e,{})]})}export{i as default};

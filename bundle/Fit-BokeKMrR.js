@@ -1,0 +1,1 @@
+import{Ot as e}from"./index-BmJTohxZ.js";var t=e();function n({children:e,width:n,chars:r}){return(0,t.jsx)(`span`,{"data-fit-text":!0,style:{"--chars":r??e.length,...n?{"--fit-w":n}:{}},children:e})}export{n as t};

@@ -1,0 +1,1 @@
+._page_1akuj_1{gap:var(--space-m);inline-size:100%;max-inline-size:var(--page-read);grid-template-columns:minmax(0,1fr);margin-inline:auto;display:grid}._narrow_1akuj_11{min-width:0}nav:has(>a[data-app-back]):has(+._page_1akuj_1){inline-size:100%;max-inline-size:var(--page-read,48rem);margin-inline:auto}

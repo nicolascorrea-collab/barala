@@ -1,0 +1,1 @@
+var e=typeof Intl<`u`&&`ListFormat`in Intl?new Intl.ListFormat(`pt-BR`,{style:`long`,type:`conjunction`}):null;function t(t){let n=t.filter(Boolean);return n.length<=1?n[0]??``:e?e.format(n):`${n.slice(0,-1).join(`, `)} e ${n.at(-1)}`}export{t};

@@ -1,0 +1,1 @@
+import{t as e}from"./Checkout-0z0-uruY.js";import{Ot as t}from"./index-BmJTohxZ.js";var n=t(),r={title:`Depositar`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};

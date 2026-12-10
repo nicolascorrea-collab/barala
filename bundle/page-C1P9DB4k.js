@@ -1,1 +1,0 @@
-import{t as e}from"./Checkout-bjFAVD-I.js";import{Ot as t}from"./index-DF7une9s.js";var n=t(),r={title:`Depositar`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};
