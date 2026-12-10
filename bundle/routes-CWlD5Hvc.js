@@ -1,0 +1,1 @@
+var e={game:`/app/jogos/21-sujo`,lobby:`/app/jogos/21-sujo/mesas`,howTo:`/app/jogos/21-sujo/como-jogar`,table:`/app/jogos/21-sujo/mesa`,rules:`/app/jogos/21-sujo/mesas?guia=regras`};export{e as t};

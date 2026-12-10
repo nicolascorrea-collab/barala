@@ -1,0 +1,1 @@
+var e=Object.freeze({version:`4.1.0`,minPlayers:2,maxPlayers:6,trainingBots:Object.freeze({min:1,max:5}),target:21,dealerStandsAt:17,dealerStandsOnSoft17:!0,swapsPerRound:1,shieldsPerRound:1,turnSeconds:20,reconnectSeconds:60,commissionBps:500,settlementModel:`v4.1-dois-potes`});export{e as t};

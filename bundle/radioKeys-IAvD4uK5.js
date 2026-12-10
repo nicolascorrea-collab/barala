@@ -1,0 +1,1 @@
+function e(e,t,n,r,i=!0){return{tabIndex:n||!i&&e===0?0:-1,onKeyDown:n=>{let i=n.key===`ArrowRight`||n.key===`ArrowDown`?1:n.key===`ArrowLeft`||n.key===`ArrowUp`?-1:n.key===`Home`?-e:n.key===`End`?t-1-e:0;if(!i)return;n.preventDefault();let a=(e+i+t)%t;r(a),(n.currentTarget.closest(`[role="radiogroup"]`)?.querySelectorAll(`[role="radio"]`))?.[a]?.focus()}}}export{e as t};

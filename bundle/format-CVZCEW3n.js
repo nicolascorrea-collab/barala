@@ -1,0 +1,1 @@
+var e=new Intl.NumberFormat(`pt-BR`,{maximumFractionDigits:0}),t=new Intl.NumberFormat(`pt-BR`,{minimumFractionDigits:2,maximumFractionDigits:2});function n(n){let r=(n||0)/100;return n%100==0?e.format(r):t.format(r)}function r(e){return e===0?`0`:`${e>0?`+`:`−`}${n(Math.abs(e))}`}export{r as n,n as t};

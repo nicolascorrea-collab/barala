@@ -1,0 +1,1 @@
+var e={game:`/app/jogos/crava`,lobby:`/app/jogos/crava/mesas`,tutorial:`/app/jogos/crava/mesas?guia=tutorial`,rules:`/app/jogos/crava/mesas?guia=regras`,table:`/app/jogos/crava/mesa`};function t(t={}){return t.casual?`${e.table}?mesa=${t.casual}`:t.online?`${e.table}?online=${t.online}`:e.table}export{t as n,e as t};

@@ -1,0 +1,1 @@
+var e={version:`r1-provisoria`,base:1e3,scale:100,priorRounds:5,minRounds:5,abandonPoints:-3,pointsScale:1e4};export{e as t};

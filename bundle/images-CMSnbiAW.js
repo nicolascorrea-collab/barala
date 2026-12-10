@@ -1,0 +1,1 @@
+function e(e){let t=e.split(`,`).map(e=>e.trim());return[...t.map(e=>{let t=e.lastIndexOf(` `),n=t===-1?``:e.slice(0,t),r=t===-1?e:e.slice(t+1);return`${n?`(min-resolution: 2.5dppx) and ${n}`:`(min-resolution: 2.5dppx)`} calc(${r} * 0.67)`}),...t].join(`, `)}export{e as t};

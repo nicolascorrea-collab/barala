@@ -1,0 +1,1 @@
+import{i as e,t}from"./assets-ClD6gR5b.js";var n={name:`21-sujo`,court:t,aceOfSpades:e.deck.aceOfSpades};export{n as t};

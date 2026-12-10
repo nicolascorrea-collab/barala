@@ -1,0 +1,1 @@
+function e(e){return e}function t(t){return e({"--game-surface":t.surface,"--game-accent":t.accent,"--game-on-surface":t.onSurface,"--game-on-accent":t.onAccent,"--focus-ring":t.focus})}export{t};
