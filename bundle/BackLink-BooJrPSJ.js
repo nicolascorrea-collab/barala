@@ -1,1 +1,0 @@
-import{Ot as e,a as t,c as n}from"./index-BmJTohxZ.js";var r=e();function i({fallback:e,className:i,children:a,...o}){return(0,r.jsx)(t,{href:e,className:i,onClick:e=>{e.defaultPrevented||e.metaKey||e.ctrlKey||e.shiftKey||e.button!==0||n()&&(e.preventDefault(),window.history.back())},...o,children:a})}export{i as t};
