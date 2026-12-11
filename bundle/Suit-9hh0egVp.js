@@ -1,1 +1,0 @@
-import{t as e}from"./Shape-Bf6vmWss.js";import{kt as t}from"./index-BSDUDdk1.js";var n=t(),r={spade:`naipe-espadas`,heart:`naipe-copas`,club:`naipe-paus`,diamond:`naipe-ouros`};function i({suit:t,...i}){return(0,n.jsx)(e,{name:r[t],...i})}var a=[`spade`,`heart`,`club`,`diamond`];export{a as n,i as t};
