@@ -1,0 +1,1 @@
+import{n as e}from"./FriendsView-CcbgQsbq.js";import{kt as t}from"./index-BSDUDdk1.js";var n=t(),r={title:`Amigos`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};
