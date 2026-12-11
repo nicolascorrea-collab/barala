@@ -1,0 +1,1 @@
+var e=Object.freeze([10,25,50,100,250,500,1e3,2500,5e3,1e4,25e3,5e4,1e5,25e4]);function t(t){return e.includes(t)}function n(t){return Object.freeze(e.filter(t))}export{t as n,n as r,e as t};
