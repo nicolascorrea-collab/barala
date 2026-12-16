@@ -1,1 +1,0 @@
-import{r as e}from"./tourState-CT9g6ZaX.js";import{h as t}from"./store-DX9KjJKm.js";import{t as n}from"./routes-BOfRwTa4.js";var r=`${n.lobby}?guia=tutorial`,i=`21-sujo`;function a(){let n=e(i),r=t();return n!==`new`||!!r?.tutorialDone}export{r as n,a as r,i as t};

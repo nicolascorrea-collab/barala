@@ -1,0 +1,1 @@
+import{t as e}from"./EventsListView-LBwhlkXt.js";import{yt as t}from"./index-BOIu-Td2.js";var n=t(),r={title:`Eventos`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};
