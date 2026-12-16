@@ -1,0 +1,1 @@
+import{n as e}from"./Checkout-BUGF7FNJ.js";import{yt as t}from"./index-BhA_4e6Q.js";var n=t(),r={title:`Retirar`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};

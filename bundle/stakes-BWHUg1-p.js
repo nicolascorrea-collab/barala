@@ -1,0 +1,1 @@
+var e=Object.freeze([10,25,50,100,250,500,1e3,2500,5e3,1e4,25e3,5e4,1e5,25e4]);function t(t){return e.includes(t)}function n(t){return Object.freeze(e.filter(t))}function r(e,t){return e===null||!Number.isFinite(e)||t<=0?0:Math.max(0,Math.floor(e/(t*100)))}function i(e,t){return t===void 0?!1:e===null||r(e,t)>=1}export{r as a,n as i,i as n,t as r,e as t};
