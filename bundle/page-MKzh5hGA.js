@@ -1,1 +1,0 @@
-import{r as e}from"./WalletView-CTLzqLXI.js";import{yt as t}from"./index-C0M9Z_GL.js";var n=t(),r={title:`Carteira`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};

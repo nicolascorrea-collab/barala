@@ -1,1 +1,0 @@
-import{o as e,r as t}from"./hooks-CHpvsshQ.js";import{t as n,yt as r}from"./index-C0M9Z_GL.js";import{t as i}from"./Toast-qgb9-47t.js";var a=r();function o({children:r}){let o=t();return e(o),(0,a.jsx)(i,{children:o.status===`ready`?r:(0,a.jsx)(`main`,{id:`conteudo`,style:{padding:`1rem`},children:(0,a.jsx)(n,{label:`Preparando a mesa`})})})}export{o as MatchGate};
