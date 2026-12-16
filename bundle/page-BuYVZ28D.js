@@ -1,1 +1,0 @@
-import{t as e}from"./CravaTableScreen-CEMzNKe3.js";import{yt as t}from"./index-BhA_4e6Q.js";var n=t(),r={title:`Mesa do CRAVA!`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};

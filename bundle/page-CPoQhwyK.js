@@ -1,0 +1,1 @@
+import{t as e}from"./EventsListView-Cso9BJYp.js";import{yt as t}from"./index-C0M9Z_GL.js";var n=t(),r={title:`Eventos`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};

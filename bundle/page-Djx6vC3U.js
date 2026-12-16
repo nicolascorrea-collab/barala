@@ -1,1 +1,0 @@
-import{t as e}from"./EventsListView-DQDaiPCf.js";import{yt as t}from"./index-BhA_4e6Q.js";var n=t(),r={title:`Eventos`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};

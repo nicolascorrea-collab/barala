@@ -1,0 +1,1 @@
+var e=`barala:ultimo-jogo`,t={"21 Sujo":`21-sujo`,"Na Manga":`na-manga`,"CRAVA!":`crava`};function n(n){let r=t[n];if(r)try{localStorage.setItem(e,r)}catch{}}function r(){try{let n=localStorage.getItem(e);return n&&Object.values(t).includes(n)?n:null}catch{return null}}export{r as n,n as t};
