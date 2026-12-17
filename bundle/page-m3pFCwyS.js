@@ -1,0 +1,1 @@
+import{r as e}from"./WalletView-CSPp5ar1.js";import{yt as t}from"./index--6yeXjvC.js";var n=t(),r={title:`Carteira`};function i(){return(0,n.jsx)(e,{})}export{i as default,r as metadata};
